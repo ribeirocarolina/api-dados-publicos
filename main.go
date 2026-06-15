@@ -19,7 +19,7 @@ func main() {
 
 	// Headers
 	req.Header.Set("Accept", "application/json")
-	req.Header.Set("chave-api-dados", "4e11f9779d6e929765dabad39c85cbf8")
+	req.Header.Set("chave-api-dados", "")
 
 	client := &http.Client{}
 	resp, err := client.Do(req)
